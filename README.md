@@ -102,6 +102,6 @@ Measured directly from `results/manifest.json`, `results/test_metrics.json`, `re
 
 <div align="center">
 
-[Launch Live Detection Studio](https://abdulqader-alshihabi.github.io/Faster-RCNN-Object-Detection/) &nbsp;|&nbsp; [Portfolio](https://abdulqader-alshihabi.github.io/) &nbsp;|&nbsp; Built by **Abdulqader Alshihabi**
+[Launch Live Detection Studio](https://abdulqader-alshihabi.github.io/Faster-RCNN-Object-Detection/) &nbsp;|&nbsp; [Portfolio](https://abdulqader-alshihabi.github.io/) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/abdulqader-alshihabi-859b19260/) &nbsp;|&nbsp; Built by **Abdulqader Alshihabi**
 
 </div>
